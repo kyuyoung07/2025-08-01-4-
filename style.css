@@ -1,0 +1,16 @@
+.box{
+    width: 100px;
+    height: 100px;
+    color: white;
+    background-color: black;
+}
+
+.position{
+    position: relative;
+    top: 50px;
+    left: 50px;
+}
+
+.box-color{
+    background-color: purple;
+}
